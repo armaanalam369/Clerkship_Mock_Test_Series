@@ -95,8 +95,8 @@ window.SET_LIST = [
   { id: 'set-48', title: 'Set 48', file: 'data/set-48.js' },
   { id: 'set-49', title: 'Set 49', file: 'data/set-49.js' },
   { id: 'set-50', title: 'Set 50', file: 'data/set-50.js' },
-  { id: 'set-51', title: 'Set 51', file: 'data/set-51.js' }
-  //{ id: 'set-42', title: 'Set 42', file: 'data/set-42.js' },
+  { id: 'set-51', title: 'Set 51', file: 'data/set-51.js' },
+  { id: 'set-52', title: 'Set 52', file: 'data/set-52.js' }
   //{ id: 'set-43', title: 'Set 43', file: 'data/set-43.js' },
   //{ id: 'set-44', title: 'Set 44', file: 'data/set-44.js' },
  // { id: 'set-45', title: 'Set 45', file: 'data/set-45.js' },

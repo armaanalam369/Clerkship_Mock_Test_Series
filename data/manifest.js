@@ -103,8 +103,8 @@ window.SET_LIST = [
   { id: 'set-56', title: 'Set 56', file: 'data/set-56.js' },
   { id: 'set-57', title: 'Set 57', file: 'data/set-57.js' },
   { id: 'set-58', title: 'Set 58', file: 'data/set-58.js' },
-  { id: 'set-59', title: 'Set 59', file: 'data/set-59.js' }
- // { id: 'set-60', title: 'Set 60', file: 'data/set-60.js' }
+  { id: 'set-59', title: 'Set 59', file: 'data/set-59.js' },
+  { id: 'set-60', title: 'Set 60', file: 'data/set-60.js' }
 ];
 
 /* ---- Motivational quotes (one per day). Add your own! ---- */
